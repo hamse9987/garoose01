@@ -1,0 +1,6 @@
+{
+  "name": "Garoose Exchange Management System",
+  "description": "Automatic eDahab Dollar (*770*) and ZAAD Dollar (*220*) SMS-to-USSD exchange operations console with exact decimal arithmetic, biometric lock, and persistent transaction ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
